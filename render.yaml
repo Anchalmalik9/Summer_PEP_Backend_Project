@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: project-pep-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: DATABASE
+        sync: false # User will set this in the Render UI
+      - key: JWT_SECRET
+        sync: false # User will set this in the Render UI
